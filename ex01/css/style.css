@@ -1,0 +1,66 @@
+/* Khai báo biến CSS theo trọng tâm kỹ thuật của đề */
+:root {
+    --mau-nen-khung: #FFFDE7;
+    --mau-vien-khung: #9E9E9E;
+    --mau-nen-tieu-de: #FFD9E6;
+    --mau-do: #D40000;
+    --mau-xanh: #0033CC;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Căn giữa khối bài thơ bằng Flexbox trên body */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: "Times New Roman", Times, serif;
+}
+
+/* Khung bao bài thơ */
+.khung-tho {
+    width: 640px;
+    background-color: var(--mau-nen-khung);
+    border: 1px solid var(--mau-vien-khung);
+    padding: 24px;
+    text-align: center;
+}
+
+/* Tiêu đề BỐN MÙA trên dải băng hồng phấn */
+.khung-tho h1 {
+    color: var(--mau-do);
+    background-color: var(--mau-nen-tieu-de);
+    font-size: 26px;
+    font-weight: bold;
+    padding: 6px 0;
+    margin: 0 0 20px 0;
+}
+
+/* Định dạng chung cho 3 khổ thơ */
+.kho {
+    font-style: italic;
+    line-height: 1.7;
+    font-size: 18px;
+}
+
+/* Màu chữ riêng cho từng khổ */
+.xanh {
+    color: var(--mau-xanh);
+}
+
+.do {
+    color: var(--mau-do);
+}
+
+/* Đường kẻ ngang ngăn cách các khổ thơ */
+hr {
+    width: 55%;
+    margin: 14px auto;
+    border: none;
+    border-top: 1px solid var(--mau-xanh);
+}
