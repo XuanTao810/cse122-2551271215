@@ -1,0 +1,151 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Cuộn trang mượt khi bấm liên kết neo */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #EEF3F8;
+    color: #222222;
+    padding: 20px;
+}
+
+.trang-web {
+    max-width: 960px;
+    margin: 0 auto;
+    background-color: #FFFFFF;
+    border: 1px solid #D0DCE8;
+}
+
+/* Tiêu đề đầu trang */
+header {
+    padding: 16px 24px;
+    border-bottom: 2px solid #1668C1;
+}
+
+header h1 {
+    color: #1668C1;
+    font-size: 24px;
+}
+
+/* Bố cục Sidebar Menu 210px + Nội dung chính */
+.than-trang {
+    display: grid;
+    grid-template-columns: 210px 1fr;
+}
+
+/* Cột menu dọc bên trái */
+.menu-trai {
+    background-color: #F4F8FC;
+    border-right: 1px solid #D0DCE8;
+    padding: 18px 16px;
+}
+
+.tieu-de-menu {
+    font-size: 11px;
+    font-weight: bold;
+    color: #666666;
+    margin-bottom: 10px;
+}
+
+.menu-trai ul {
+    list-style: none;
+}
+
+.menu-trai li {
+    margin-bottom: 8px;
+}
+
+.menu-trai a {
+    color: #1668C1;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.menu-trai a:hover {
+    text-decoration: underline;
+}
+
+/* Vùng nội dung chính bên phải */
+.noi-dung-chinh {
+    padding: 18px 22px;
+}
+
+.chuyen-muc {
+    margin-bottom: 24px;
+}
+
+/* Thanh tiêu đề chuyên mục nền xanh chữ trắng */
+.thanh-muc {
+    background-color: #1668C1;
+    color: #FFFFFF;
+    font-size: 14px;
+    padding: 6px 12px;
+    border-radius: 3px;
+    margin-bottom: 12px;
+}
+
+/* Lưới từng bài viết: chữ bên trái, ảnh 140px bên phải */
+.bai-viet {
+    display: grid;
+    grid-template-columns: 1fr 140px;
+    gap: 16px;
+    align-items: start;
+    padding: 10px 0;
+    border-bottom: 1px solid #EAEAEA;
+}
+
+.tom-tat h3 {
+    color: #1668C1;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.tom-tat p {
+    font-size: 13px;
+    line-height: 1.5;
+    color: #333333;
+}
+
+.bai-viet img {
+    width: 140px;
+    height: 100px;
+    object-fit: cover;
+    border: 1px solid #DDDDDD;
+}
+
+/* Liên kết Về đầu trang căn phải */
+.ve-dau {
+    text-align: right;
+    margin-top: 8px;
+}
+
+.ve-dau a {
+    color: #1668C1;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.ve-dau a:hover {
+    text-decoration: underline;
+}
+
+/* Thích ứng màn hình nhỏ */
+@media (max-width: 700px) {
+    .than-trang {
+        grid-template-columns: 1fr;
+    }
+    .menu-trai {
+        border-right: none;
+        border-bottom: 1px solid #D0DCE8;
+    }
+    .bai-viet {
+        grid-template-columns: 1fr;
+    }
+}
