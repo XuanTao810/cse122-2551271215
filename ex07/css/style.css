@@ -1,0 +1,98 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Times New Roman", Times, serif;
+    background-color: #F2F4F7;
+    color: #222222;
+    padding: 30px 20px;
+}
+
+/* Khung trang trắng rộng 860px, đổ bóng */
+.khung-km {
+    max-width: 860px;
+    margin: 0 auto;
+    background-color: #FFFFFF;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Dải tiêu đề chính nền đỏ */
+header {
+    background-color: #C8102E;
+    color: #FFFFFF;
+    padding: 14px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 24px;
+}
+
+/* Dải tiêu đề phụ nền hồng nhạt */
+.dai-phu {
+    background-color: #FBE3E8;
+    color: #C8102E;
+    font-weight: 700;
+    padding: 7px;
+    text-align: center;
+    font-size: 15px;
+}
+
+/* Bố cục 2 cột có cột 1px ở giữa làm vạch kẻ */
+.noi-dung-2-cot {
+    display: grid;
+    grid-template-columns: 1fr 1px 1fr;
+    gap: 20px;
+    padding: 24px;
+}
+
+/* Vạch phân cách dọc */
+.vach-ngan {
+    background-color: #DDDDDD;
+}
+
+/* Ảnh sản phẩm nổi góc phải cột 1 */
+.anh-sp {
+    width: 150px;
+    float: right;
+    margin: 0 0 12px 14px;
+}
+
+/* Tiêu đề các mục màu đỏ */
+h2 {
+    color: #C8102E;
+    font-size: 16px;
+    margin: 12px 0 8px;
+}
+
+h2:first-of-type {
+    margin-top: 0;
+}
+
+.o-vuong {
+    font-size: 13px;
+}
+
+/* Danh sách dấu chấm tròn đặc */
+ul {
+    padding-left: 20px;
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+/* Thích ứng màn hình nhỏ */
+@media (max-width: 680px) {
+    .noi-dung-2-cot {
+        grid-template-columns: 1fr;
+    }
+    .vach-ngan {
+        height: 1px;
+    }
+}
