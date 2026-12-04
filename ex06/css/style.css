@@ -1,0 +1,87 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Nền trang màu kem ấm */
+body {
+    font-family: "Times New Roman", Times, serif;
+    background-color: #FAF3E0;
+    color: #222222;
+    padding: 30px 20px;
+}
+
+.container {
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+/* Tiêu đề màu cam đậm, căn giữa */
+h1 {
+    color: #E65100;
+    font-size: 26px;
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+/* Lưới 2 cột: cột ảnh 220px, cột bảng tự co giãn */
+.bo-cuc {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 24px;
+    align-items: center;
+}
+
+.anh-minh-hoa {
+    width: 100%;
+    display: block;
+}
+
+/* Bảng dữ liệu gộp viền và đổ bóng nhẹ */
+table {
+    width: 100%;
+    background-color: #FFFFFF;
+    border-collapse: collapse;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Hàng tiêu đề bảng nền cam, chữ trắng in đậm */
+thead th {
+    background-color: #E65100;
+    color: #FFFFFF;
+    font-weight: bold;
+    padding: 9px 12px;
+}
+
+/* Các ô dữ liệu ngăn cách bởi viền ngang mảnh */
+tbody td {
+    padding: 8px 12px;
+    border-bottom: 1px solid #E0D6C2;
+}
+
+/* Tô nền xen kẽ: dòng chẵn nền kem nhạt */
+tbody tr:nth-child(even) {
+    background-color: #FDF8EF;
+}
+
+/* Cột STT rộng 60px, căn giữa; cột Tên món ăn căn trái */
+.cot-stt {
+    width: 60px;
+    text-align: center;
+}
+
+.cot-ten {
+    text-align: left;
+}
+
+/* Thích ứng màn hình nhỏ */
+@media (max-width: 600px) {
+    .bo-cuc {
+        grid-template-columns: 1fr;
+    }
+    .anh-minh-hoa {
+        max-width: 200px;
+        margin: 0 auto;
+    }
+}
