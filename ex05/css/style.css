@@ -1,0 +1,83 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Times New Roman", Times, serif;
+    color: #222222;
+    padding: 30px 20px;
+}
+
+.container {
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+/* Tiêu đề chính màu hồng đậm, căn giữa */
+h1 {
+    color: #C2185B;
+    font-size: 26px;
+    text-align: center;
+    margin: 0 0 22px;
+}
+
+/* Lưới 2 cột: trái 220px, phải tự co giãn */
+.bo-cuc-2-cot {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.anh-hoa {
+    width: 100%;
+    display: block;
+}
+
+/* Nhãn tiêu đề mục nền hồng nhạt */
+.nhan-muc {
+    background-color: #FFC0CB;
+    color: #000000;
+    font-weight: bold;
+    display: inline-block;
+    padding: 4px 10px;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+/* Danh sách dấu chấm vuông đặc */
+.ds-vuong {
+    list-style-type: square;
+    padding-left: 22px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+/* Danh sách dấu chấm tròn rỗng */
+.ds-tron {
+    list-style-type: circle;
+    padding-left: 22px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+/* Dòng bản quyền cuối cột phải */
+.ban-quyen {
+    color: #0000EE;
+    text-decoration: underline;
+    text-align: center;
+    font-size: 15px;
+}
+
+/* Thích ứng màn hình nhỏ */
+@media (max-width: 600px) {
+    .bo-cuc-2-cot {
+        grid-template-columns: 1fr;
+    }
+    .anh-hoa {
+        max-width: 220px;
+        margin: 0 auto;
+    }
+}
