@@ -1,0 +1,75 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Times New Roman", Times, serif;
+    background-color: #f1f5f9;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.khung-bai {
+    width: 100%;
+    max-width: 560px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+
+/* Khung đồng hồ nền đen (#000000) */
+.dong-ho {
+    width: 100%;
+    background-color: #000000;
+    border-radius: 16px;
+    padding: 28px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+.dong-ho img {
+    height: 64px;
+    width: auto;
+    display: block;
+}
+
+/* Hiệu ứng nhấp nháy cho 2 dấu hai chấm */
+.dau-hai-cham {
+    animation: nhap-nhay 1s steps(1, end) infinite;
+}
+
+@keyframes nhap-nhay {
+    0%, 49% {
+        opacity: 1;
+    }
+    50%, 100% {
+        opacity: 0.2;
+    }
+}
+
+/* Khung lời chào phía dưới */
+.khung-chao {
+    width: 100%;
+    max-width: 460px;
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 20px 28px;
+    text-align: center;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.chao {
+    color: #c62828;
+    font-size: 42px;
+    font-weight: bold;
+    line-height: 1.2;
+}
