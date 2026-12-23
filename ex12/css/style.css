@@ -1,0 +1,128 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Times New Roman", Times, serif;
+    background-color: #f4f6f9;
+    background-image: url("../images/Nen.gif");
+    background-repeat: repeat;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Khung chính rộng 420px */
+.khung-bai {
+    width: 100%;
+    max-width: 420px;
+    background: rgba(255, 255, 255, 0.94);
+    border-radius: 10px;
+    padding: 28px 24px;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.12);
+    text-align: center;
+}
+
+/* Tờ lịch bloc ở trên */
+.to-lich {
+    background-color: #FFFFFF;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 24px 16px;
+}
+
+.nam {
+    color: #C62828;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.thang {
+    color: #1565C0;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.ngay {
+    color: #C62828;
+    font-size: 52px;
+    font-weight: bold;
+    line-height: 1.1;
+    margin-bottom: 8px;
+}
+
+.thu {
+    color: #1565C0;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Dòng lời chào ở giữa */
+.chao {
+    color: #C62828;
+    font-size: 17px;
+    font-style: italic;
+    font-weight: bold;
+    margin: 16px 0;
+}
+
+/* Biểu mẫu nhập ở dưới */
+#form-lich {
+    border: 2px solid #1565C0;
+    border-radius: 8px;
+    padding: 14px 12px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    background-color: #FFFFFF;
+}
+
+.nhom-nhap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.nhom-nhap label {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    color: #333333;
+}
+
+.nhom-nhap input {
+    width: 68px;
+    padding: 6px 4px;
+    text-align: center;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.nhom-nhap input:focus {
+    outline: none;
+    border-color: #1565C0;
+}
+
+.nut-in {
+    background-color: #546e7a;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 14px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    line-height: 1.25;
+}
+
+.nut-in:hover {
+    background-color: #37474f;
+}
