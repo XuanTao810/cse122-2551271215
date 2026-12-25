@@ -1,0 +1,104 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #e5e7eb;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Vỏ máy tính: rộng 320px, nền #111827, bo góc 16px */
+.may-tinh {
+    width: 320px;
+    background-color: #111827;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+/* Màn hình số: nền xanh rêu tối #022c22, chữ xanh lá sáng #4ade80 */
+.man-hinh {
+    background-color: #022c22;
+    color: #4ade80;
+    font-family: "Courier New", monospace;
+    text-align: right;
+    padding: 14px 16px;
+    border-radius: 10px;
+    margin-bottom: 16px;
+    min-height: 88px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    word-break: break-all;
+}
+
+.phep-tinh {
+    font-size: 15px;
+    min-height: 22px;
+    opacity: 0.9;
+}
+
+.ket-qua {
+    font-size: 34px;
+    font-weight: bold;
+    line-height: 1.15;
+}
+
+/* Bàn phím lưới 4 cột x 5 hàng */
+.luoi-phim {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 9px;
+}
+
+.luoi-phim button {
+    border: none;
+    border-radius: 8px;
+    padding: 16px 0;
+    font-size: 18px;
+    font-weight: bold;
+    color: #ffffff;
+    cursor: pointer;
+    transition: opacity 0.15s ease, transform 0.08s ease;
+}
+
+.luoi-phim button:hover {
+    opacity: 0.9;
+}
+
+.luoi-phim button:active {
+    transform: scale(0.96);
+}
+
+/* Các nút số 0-9 và dấu . */
+.so {
+    background-color: #25313f;
+}
+
+/* Nút số 0 chiếm 2 cột */
+.rong {
+    grid-column: span 2;
+}
+
+/* Các nút phép tính +, -, ×, ÷, (, ) */
+.op {
+    background-color: #0d6efd;
+}
+
+/* Nút C xóa sạch màn hình */
+.xoa {
+    background-color: #dc2626;
+}
+
+/* Nút = tính kết quả */
+.bang {
+    background-color: #16a34a;
+}
