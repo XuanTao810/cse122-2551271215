@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 20 - Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Bộ lọc SVG dùng cho hiệu ứng Wave (gợn sóng) -->
+    <svg width="0" height="0" style="position: absolute;">
+        <defs>
+            <filter id="song">
+                <feTurbulence type="turbulence" baseFrequency="0.02 0.05" numOctaves="2" result="nhieu" />
+                <feDisplacementMap in="SourceGraphic" in2="nhieu" scale="12" xChannelSelector="R" yChannelSelector="G" />
+            </filter>
+        </defs>
+    </svg>
+
+    <main class="phong-thi-nghiem">
+        <!-- Khung trưng bày ảnh ở giữa -->
+        <div class="khung-anh">
+            <img src="images/hoahong.gif" alt="Hoa hồng" id="anh-mau" class="ef-gray">
+            <p class="chu-anh-kim">Special For You</p>
+        </div>
+
+        <!-- Thanh điều khiển 13 nút hiệu ứng -->
+        <div class="thanh-nut" id="thanh-nut">
+            <button type="button" class="active" data-effect="ef-gray">Gray</button>
+            <button type="button" data-effect="ef-xray">Xray</button>
+            <button type="button" data-effect="ef-invert">Invert</button>
+            <button type="button" data-effect="ef-fliph">FlipH</button>
+            <button type="button" data-effect="ef-flipv">FlipV</button>
+            <button type="button" data-effect="ef-glow">Glow</button>
+            <button type="button" data-effect="ef-shadow">Shadow</button>
+            <button type="button" data-effect="ef-bold-shadow">Bold Shadow</button>
+            <button type="button" data-effect="ef-drop-shadow">DropShadow</button>
+            <button type="button" data-effect="ef-blur">Blur</button>
+            <button type="button" data-effect="ef-wave">Wave</button>
+            <button type="button" data-effect="ef-mask">Mask</button>
+            <button type="button" data-effect="ef-alpha">Alpha</button>
+        </div>
+    </main>
+
+    <script>
+        const anhMau = document.getElementById("anh-mau");
+        const danhSachNut = document.querySelectorAll("#thanh-nut button");
+
+        danhSachNut.forEach(function (nut) {
+            nut.addEventListener("click", function () {
+                // Bỏ trạng thái active ở các nút khác
+                danhSachNut.forEach(function (b) {
+                    b.classList.remove("active");
+                });
+
+                // Bật màu xanh cho nút vừa bấm
+                nut.classList.add("active");
+
+                // Đổi hiệu ứng tương ứng cho ảnh
+                const hieuUng = nut.getAttribute("data-effect");
+                anhMau.className = hieuUng;
+            });
+        });
+    </script>
+</body>
+</html>
