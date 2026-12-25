@@ -1,0 +1,70 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Times New Roman", Times, serif;
+    background-color: #faf8f5;
+    color: #222222;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 28px 16px;
+}
+
+/* Khung 2 cột: rộng 880px, lưới 300px 1fr, gap 28px */
+.bai-viet {
+    width: 100%;
+    max-width: 880px;
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 28px;
+    align-items: start;
+}
+
+/* Ảnh đồi cát: rộng 100%, bo góc 8px, đổ bóng */
+.bai-viet img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    display: block;
+}
+
+/* Tiêu đề vàng đồng có bóng đổ kép */
+h1 {
+    color: #C9A227;
+    font-size: 28px;
+    font-weight: bold;
+    line-height: 1.25;
+    margin-bottom: 14px;
+    text-shadow: 1px 1px 0 #fff, 2px 2px 4px rgba(0, 0, 0, 0.25);
+}
+
+/* Khung viền nét đứt màu cam #E07B00 */
+.noi-dung {
+    border: 2px dashed #E07B00;
+    border-radius: 8px;
+    padding: 20px;
+    background-color: #ffffff;
+}
+
+.noi-dung p {
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 14px;
+    text-align: justify;
+}
+
+.noi-dung p:last-child {
+    margin-bottom: 0;
+}
+
+/* Từ khóa địa danh nổi bật màu đỏ */
+.nhan-do {
+    color: #C62828;
+    font-weight: 700;
+}
