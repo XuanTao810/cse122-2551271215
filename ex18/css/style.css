@@ -1,0 +1,103 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Times New Roman", Times, serif;
+    background-color: #f8f5f0;
+    color: #222222;
+    padding: 28px 16px;
+}
+
+.khung-bai {
+    max-width: 820px;
+    margin: 0 auto;
+    background-color: #fffdfa;
+    padding: 28px 32px;
+    border-radius: 10px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+}
+
+/* Tiêu đề chính 2 dòng màu cam đậm #E65100 */
+h1 {
+    color: #E65100;
+    font-size: 30px;
+    font-weight: bold;
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+h1 span {
+    display: block;
+    font-size: 0.6em;
+    font-weight: 400;
+    margin-top: 2px;
+}
+
+/* Khung bài báo 2 cột tỉ lệ 2fr : 1fr */
+.cot-bai {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.noi-dung p {
+    font-size: 15px;
+    line-height: 1.65;
+    margin-bottom: 14px;
+    text-align: justify;
+}
+
+.noi-dung p:last-child {
+    margin-bottom: 0;
+}
+
+/* Drop Cap: chỉ áp dụng chữ cái đầu tiên của đoạn văn đầu tiên */
+.cot-bai p:first-of-type::first-letter {
+    color: #E65100;
+    font-size: 3rem;
+    font-weight: bold;
+    float: left;
+    line-height: 0.85;
+    padding-right: 8px;
+    padding-top: 4px;
+}
+
+.khung-anh img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    display: block;
+}
+
+/* Hộp phụ "Hương vị miền Nam" */
+.hop-phu {
+    border: 2px solid #2E7D32;
+    background-color: #f4fbf4;
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin-top: 20px;
+}
+
+.hop-phu h2 {
+    color: #2E7D32;
+    font-size: 16px;
+    font-style: italic;
+    margin-bottom: 10px;
+}
+
+/* Danh sách 7 món chia thành 2 cột */
+.hop-phu ul {
+    columns: 2;
+    column-gap: 32px;
+    padding-left: 18px;
+}
+
+.hop-phu li {
+    font-size: 14px;
+    line-height: 1.8;
+    break-inside: avoid;
+}
